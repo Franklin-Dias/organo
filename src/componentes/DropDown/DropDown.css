@@ -1,0 +1,21 @@
+.dropdown {
+  margin: 24px 0;
+}
+
+.dropdown select {
+  background-color: #fff;
+  box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.16);
+  width: 100%;
+  border: none;
+  border-radius: 12px;
+  font-size: 20px;
+  padding: 22px;
+  box-sizing: border-box;
+}
+
+.dropdown label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 8px;
+  font-size: 18px;
+}
